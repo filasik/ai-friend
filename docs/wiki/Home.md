@@ -12,7 +12,7 @@ AI Friend reads the public chat of your server and posts short replies as a bot 
 
 | | |
 | :--- | :--- |
-| **Platform** | Paper `26.4` or newer (Folia-compatible schedulers) |
+| **Platform** | Paper `26.3` or newer (tested on 26.4) (Folia-compatible schedulers) |
 | **Java** | 25 |
 | **Current version** | 3.1.1 |
 | **License** | MIT |

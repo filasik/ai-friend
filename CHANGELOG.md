@@ -4,7 +4,7 @@
 
 Support for Minecraft / Paper 26.4. No config change (`config-version` stays 8).
 
-- Built against the Paper 26.4 API (`api-version: 26.4`); Paper 26.4 or newer is now required (Paper 26.3 servers should stay on 3.1.1)
+- Built and tested against the Paper 26.4 API; `api-version` stays 26.3, so the same jar runs on Paper 26.3 and 26.4
 - Modrinth and Hangar releases are tagged for 26.4
 
 ## 3.1.1

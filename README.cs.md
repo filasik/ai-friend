@@ -7,7 +7,7 @@
 **Přátelský AI společník v chatu pro servery Paper.**
 Čte veřejný chat a posílá krátké odpovědi jako bot s vaším jménem, jazykem a povahou. Využije OpenAI, Claude, lokální model Ollama nebo libovolný server kompatibilní s OpenAI.
 
-[![Paper](https://img.shields.io/badge/Paper-26.4-1f6feb?style=flat-square)](https://papermc.io)
+[![Paper](https://img.shields.io/badge/Paper-26.3%20%E2%80%93%2026.4-1f6feb?style=flat-square)](https://papermc.io)
 [![Java](https://img.shields.io/badge/Java-25-e0a21a?style=flat-square)](https://adoptium.net)
 [![License](https://img.shields.io/badge/license-MIT-2ea043?style=flat-square)](LICENSE)
 
@@ -50,7 +50,7 @@
 
 | | |
 |---|---|
-| Server | Paper **26.4** nebo novější (**jen Paper**; Spigot a čisté Bukkit se od 2.0.0 nepodporují) |
+| Server | Paper **26.3** nebo novější (testováno na 26.4) (**jen Paper**; Spigot a čisté Bukkit se od 2.0.0 nepodporují) |
 | Java | **25** |
 | Síť | Odchozí HTTPS k poskytovateli, kterého používáte: `api.openai.com`, `api.anthropic.com`, váš vlastní endpoint, nebo nic mimo vaši síť u lokální Ollamy. Plus `api.github.com` pro kontrolu aktualizací |
 | Klíč | OpenAI klíč, Anthropic klíč, nebo žádný u Ollamy / lokálních serverů bez klíče |

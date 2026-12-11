@@ -4,7 +4,7 @@
 
 | | |
 | :--- | :--- |
-| **Server** | Paper **26.4** or newer. Spigot and plain Bukkit are not supported since 2.0.0 |
+| **Server** | Paper **26.3** or newer (tested on 26.4). Spigot and plain Bukkit are not supported since 2.0.0 |
 | **Java** | **25** |
 | **Network** | Outbound HTTPS to the provider you use (`api.openai.com`, `api.anthropic.com`, your own endpoint, or nothing outside your network for a local Ollama), plus `api.github.com` for update checks. The **first start** also needs Maven Central (see below) |
 | **Key** | An OpenAI key, an Anthropic key, or none for Ollama and keyless local servers |
