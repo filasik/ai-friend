@@ -6,7 +6,7 @@ A friendly AI companion for your Minecraft chat. It reads the public chat and po
 
 ![banner](https://raw.githubusercontent.com/filasik/ai-friend/main/docs/assets/banner.png)
 
-> **Paper only.** Version 3.x requires Paper 26.3+ and Java 25. Spigot and Bukkit are no longer supported; the 1.x jar stays available on [GitHub](https://github.com/filasik/ai-friend/releases).
+> **Paper only.** Version 3.x requires Paper 26.3+ (tested on 26.4) and Java 25. Spigot and Bukkit are no longer supported; the 1.x jar stays available on [GitHub](https://github.com/filasik/ai-friend/releases).
 
 ## Features
 - One short reply per interval (`interval-seconds`, default 60) as `<chatbot-name>: <reply>`, plus direct questions with `/ai <question>` or `@AI Friend ...`
@@ -77,7 +77,7 @@ Chat of your players is therefore sent to the provider you chose (never to the p
 - **PlaceholderAPI** (soft dependency): `%aifriend_state%`, `%aifriend_mood%` (happy/sleepy/confused/off), `%aifriend_lastmessage%`, `%aifriend_provider%`, `%aifriend_queued%`, `%aifriend_muted%`, `%aifriend_calls_left%`.
 
 ## Compatibility
-- Paper 26.3+ (Java 25). Not Spigot or Bukkit.
+- Paper 26.3+ (tested on 26.4) (Java 25). Not Spigot or Bukkit.
 - Needs outbound HTTPS to your chosen provider (not for a local Ollama). The first start downloads the plugin's libraries (database drivers, connection pool) from Maven Central.
 
 ## Support

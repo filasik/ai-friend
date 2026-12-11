@@ -7,7 +7,7 @@
 **A friendly AI chat companion for Paper servers.**
 It reads the public chat and posts short replies as a bot of your own name, language and personality, using OpenAI, Claude, a local Ollama model or any OpenAI-compatible server.
 
-[![Paper](https://img.shields.io/badge/Paper-26.3-1f6feb?style=flat-square)](https://papermc.io)
+[![Paper](https://img.shields.io/badge/Paper-26.3%20%E2%80%93%2026.4-1f6feb?style=flat-square)](https://papermc.io)
 [![Java](https://img.shields.io/badge/Java-25-e0a21a?style=flat-square)](https://adoptium.net)
 [![License](https://img.shields.io/badge/license-MIT-2ea043?style=flat-square)](LICENSE)
 [![Build](https://img.shields.io/github/actions/workflow/status/filasik/ai-friend/build.yml?style=flat-square&label=build)](https://github.com/filasik/ai-friend/actions)
@@ -51,7 +51,7 @@ It reads the public chat and posts short replies as a bot of your own name, lang
 
 | | |
 |---|---|
-| Server | Paper **26.3** or newer (**Paper only**; Spigot and plain Bukkit are not supported since 2.0.0) |
+| Server | Paper **26.3** or newer (tested on 26.4) (**Paper only**; Spigot and plain Bukkit are not supported since 2.0.0) |
 | Java | **25** |
 | Network | Outbound HTTPS to the provider you use: `api.openai.com`, `api.anthropic.com`, your own endpoint, or nothing outside your network for a local Ollama. Plus `api.github.com` for update checks |
 | Key | An OpenAI key, an Anthropic key, or none for Ollama / keyless local servers |

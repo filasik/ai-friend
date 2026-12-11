@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.1.2
+
+Support for Minecraft / Paper 26.4. No config change (`config-version` stays 8).
+
+- Built and tested against the Paper 26.4 API; `api-version` stays 26.3, so the same jar runs on Paper 26.3 and 26.4
+- Modrinth and Hangar releases are tagged for 26.4
+
 ## 3.1.1
 
 Fixes found in a live test with Claude Haiku 5.5. No config change (`config-version` stays 8).
